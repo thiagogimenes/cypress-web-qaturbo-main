@@ -1,0 +1,15 @@
+{
+  "name": "cypress-web-qaturbo-main",
+  "version": "1.0.0",
+  "description": "Projeto de automação de teste web com cypress.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cypress": "^15.11.0"
+  }
+}
